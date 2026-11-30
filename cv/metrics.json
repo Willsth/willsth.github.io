@@ -1,19 +1,19 @@
 {
   "source": "Google Scholar",
-  "updated": "2026-11-23",
-  "citations": 58,
+  "updated": "2026-11-30",
+  "citations": 64,
   "h_index": 4,
   "i10_index": 2,
   "per_year": {
     "2024": 3,
     "2025": 21,
-    "2026": 34
+    "2026": 40
   },
   "articles": [
     {
       "title": "Low‐cost portable EEG device for bridging the diagnostic gap in resource‐limited areas",
       "year": 2024,
-      "citations": 28
+      "citations": 29
     },
     {
       "title": "Concept-based explainability for an EEG transformer model",
@@ -23,7 +23,7 @@
     {
       "title": "Mechanistic Interpretability of EEG Foundation Models via Sparse Autoencoders",
       "year": 2026,
-      "citations": 6
+      "citations": 9
     },
     {
       "title": "Speed: Scalable preprocessing of eeg data for self-supervised learning",
@@ -36,22 +36,27 @@
       "citations": 2
     },
     {
+      "title": "Real-Time EEG Cap Electrode Detection for Guided Point-of-Care Placement",
+      "year": 2026,
+      "citations": 1
+    },
+    {
       "title": "Clinical Utility and Feasibility of Smartphone-based EEG in Kenya: A Multicenter Observational Study",
       "year": 2026,
       "citations": 1
     },
     {
-      "title": "Real-Time EEG Cap Electrode Detection for Guided Point-of-Care Placement",
+      "title": "Clinical Feasibility of Smartphone-based EEG in Kenya",
+      "year": 2026,
+      "citations": 1
+    },
+    {
+      "title": "Artificial intelligence‐enabled quality assurance for point‐of‐care electroencephalographic cap placement by inexperienced users",
       "year": 2026,
       "citations": 0
     },
     {
       "title": "Feasibility of a Smartphone-based EEG Recording System for Neurological Evaluation in Kenya (P2-10.001)",
-      "year": 2026,
-      "citations": 0
-    },
-    {
-      "title": "Clinical Feasibility of Smartphone-based EEG in Kenya",
       "year": 2026,
       "citations": 0
     }
@@ -78,6 +83,12 @@
     {
       "date": "2026-11-23",
       "citations": 58,
+      "h_index": 4,
+      "i10_index": 2
+    },
+    {
+      "date": "2026-11-30",
+      "citations": 64,
       "h_index": 4,
       "i10_index": 2
     }

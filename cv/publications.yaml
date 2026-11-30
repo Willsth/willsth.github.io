@@ -95,7 +95,7 @@ peer_reviewed:
       booktitle: "Advances in Neural Information Processing Systems"
       note: "To appear"
     year: 2026
-    citations: 6
+    citations: 9
     url: "https://arxiv.org/abs/2605.13930"
     code: "https://github.com/BrainCapture/mechanistic-interpretability-for-eeg-foundation-models"
 
@@ -129,7 +129,7 @@ peer_reviewed:
       pages: "694--700"
       doi: "10.1002/epd2.20266"
     year: 2024
-    citations: 28
+    citations: 29
     url: "https://onlinelibrary.wiley.com/doi/10.1002/epd2.20266"
 
   - title: "SPEED: Scalable Preprocessing of EEG Data for Self-Supervised Learning"
