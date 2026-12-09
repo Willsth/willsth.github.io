@@ -45,6 +45,25 @@ media:
     note: In Danish
 
 posters:
+  - title: "Mechanistic Interpretability of EEG Foundation Models via Sparse Autoencoders"
+    authors: "W Lehn-Schiøler, MR Kjær, R Thapa, MG Pedersen, AM Storgaard, N Williams, A Brink-Kjær, T Lehn-Schiøler, S Puthusserypady, J Zou, LK Hansen"
+    event: "NeurIPS 2026 · Paris"
+    date: "Dec 2026"
+    year: 2026
+    pdf: "media/posters/neurips-2026.pdf"
+    image: "media/posters/neurips-2026.jpg"
+    paper: "https://arxiv.org/abs/2605.13930"
+    abstract: >-
+      EEG foundation models flag abnormal clinical EEG with AUROC 0.94–0.95, but their
+      neurons are in superposition: each mixes pathology with age, medication and more, so a
+      confound can hide in plain sight. We train a sparse autoencoder on every layer of three
+      EEG foundation models (SleepFM, REVE and LaBraM), unpacking each layer into a larger
+      dictionary of sparsely firing features tied to clinical concepts. Clamping those
+      features steers the model, and a spectral decoder turns the result back into brain
+      rhythms, so every feature can be read in the frequency bands clinicians already use.
+      This lets us check that an abnormal flag rests on signs a neurologist would read, such
+      as pathological slowing, rather than a shortcut like the patient's age or medication.
+
   - title: "Clinical Utility and Feasibility of Smartphone-based EEG Across Hospitals in Kenya"
     authors: "N Enkhtsetseg, W Lehn-Schiøler, A Storgaard, MG Pedersen, DR Rice, G Wambugu, NJ Fidele, AA Arbune, SA Larsen, S Beniczky, FJ Mateen"
     event: "AAN Annual Meeting · Chicago"

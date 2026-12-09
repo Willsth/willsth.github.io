@@ -7,6 +7,9 @@
 #          leave the site, so add target="_blank" rel="noopener noreferrer" to those)
 
 news:
+  - date: "2026-12"
+    text: 'Presenting our <a href="presentations.html#poster-neurips-2026">poster on sparse autoencoders for EEG foundation models</a> at NeurIPS 2026 in Paris.'
+
   - date: "2026-11"
     text: 'Our randomized crossover study of <a href="https://onlinelibrary.wiley.com/doi/10.1002/epi.70591" target="_blank" rel="noopener noreferrer">AI-guided EEG cap placement by inexperienced users</a> is published in Epilepsia.'
 

@@ -98,6 +98,7 @@ peer_reviewed:
     citations: 9
     url: "https://arxiv.org/abs/2605.13930"
     code: "https://github.com/BrainCapture/mechanistic-interpretability-for-eeg-foundation-models"
+    poster: "media/posters/neurips-2026.pdf"
 
   - title: "Feasibility of a Smartphone-based EEG Recording System for Neurological Evaluation in Kenya"
     authors: "N Enkhtsetseg, W Lehn-Schiøler, NJ Fidele, T Lehn-Schiøler, et al."
