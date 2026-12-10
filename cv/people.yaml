@@ -34,6 +34,7 @@ groups:
         scholar: "https://scholar.google.com/citations?user=gQVuJh8AAAAJ&hl=en"
         relation: "One of my main supervisors"
         author: "LK Hansen"
+        photo: "media/people/lars-kai-hansen.jpg"
       - name: "Sándor Beniczky"
         role: "Clinical Professor, University of Copenhagen &amp; Danish Epilepsy Centre"
         url: "https://ikm.ku.dk/english/contact/specialties/neurology/?pure=en%2Fpersons%2F504787"
@@ -48,6 +49,7 @@ groups:
         scholar: "https://scholar.google.com/citations?user=HcBaWxkAAAAJ&hl=en"
         relation: "One of my main supervisors"
         author: "S Puthusserypady"
+        photo: "media/people/sadasivan-puthusserypady.jpg"
 
   - title: "Industry"
     people: []
