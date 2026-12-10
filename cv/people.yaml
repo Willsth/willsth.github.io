@@ -32,7 +32,7 @@ groups:
         relation: "One of my main supervisors"
         author: "LK Hansen"
       - name: "Sándor Beniczky"
-        role: "Professor, University of Copenhagen"
+        role: "Professor, University of Copenhagen &amp; Danish Epilepsy Centre"
         relation: "One of my main supervisors"
         author: "S Beniczky"
       - name: "Sadasivan Puthusserypady"
