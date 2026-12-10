@@ -1,6 +1,6 @@
-"""Render publications.html, presentations.html and news.html, and the generated
-blocks of index.html, from cv/publications.yaml, cv/media.yaml, cv/news.yaml and
-cv/metrics.json.
+"""Render publications.html, presentations.html, news.html and people.html, and the
+generated blocks of index.html, from cv/publications.yaml, cv/media.yaml,
+cv/news.yaml, cv/people.yaml and cv/metrics.json.
 
 index.html is hand-written except between these marker pairs, which are replaced:
     <!-- BEGIN news --> ... <!-- END news -->
@@ -28,7 +28,7 @@ SCHOLAR = "https://scholar.google.com/citations?user=7K_-v1UAAAAJ&hl=en&oi=ao"
 
 NAV_LINKS = [("index.html#research", "Research"), ("publications.html", "Publications"),
              ("presentations.html", "Presentations"), ("index.html#braincapture", "BrainCapture"),
-             ("cv.html", "CV"), ("students.html", "Students")]
+             ("cv.html", "CV"), ("students.html", "Students"), ("people.html", "People")]
 
 
 def nav(current):
@@ -479,6 +479,69 @@ def news_page(news):
     return html + END
 
 
+def initials(name):
+    parts = [w for w in name.split() if w[0].isalpha()]
+    return (parts[0][0] + parts[-1][0]).upper() if len(parts) > 1 else name[:2].upper()
+
+
+def ext_link(href, label):
+    return f'<a href="{escape(href)}" target="_blank" rel="noopener noreferrer">{label}</a>'
+
+
+def person_card(p, joint, indent):
+    """One person: avatar, name (linked to `url`, else LinkedIn, else Scholar), role,
+    LinkedIn/Scholar links, joint-paper count, and `relation` shown on hover/focus."""
+    if p.get("photo"):
+        avatar = f'<img class="avatar" src="{escape(p["photo"])}" alt="" loading="lazy" width="96" height="96">'
+    else:
+        avatar = f'<span class="avatar" aria-hidden="true">{initials(p["name"])}</span>'
+    home = p.get("url") or p.get("linkedin") or p.get("scholar")
+    name = ext_link(home, escape(p["name"])) if home else escape(p["name"])
+    relation = p.get("relation")
+    lines = [f'{indent}<li class="person"{' tabindex="0"' if relation else ""}>',
+             f"{indent}    {avatar}", f"{indent}    <h3>{name}</h3>"]
+    if p.get("role"):
+        lines.append(f'{indent}    <p>{p["role"]}</p>')
+    links = [ext_link(p[k], label) for k, label in (("linkedin", "LinkedIn"), ("scholar", "Scholar"))
+             if p.get(k) and p[k] != home]
+    if links:
+        lines.append(f'{indent}    <p class="person-links">{" · ".join(links)}</p>')
+    n = joint.get(p.get("author"), 0)
+    if n:
+        lines.append(f'{indent}    <p class="person-papers">{n} paper{"s" if n > 1 else ""} together</p>')
+    if relation:
+        lines.append(f'{indent}    <p class="person-relation">{relation}</p>')
+    lines.append(f"{indent}</li>")
+    return "\n".join(lines)
+
+
+def people_page(people, data):
+    joint = {}
+    for p in data["preprints"] + data["peer_reviewed"]:
+        for a in {x.strip() for x in p["authors"].split(",")}:
+            joint[a] = joint.get(a, 0) + 1
+    html = head(
+        "people.html", "People",
+        "Students, researchers, professors and industry partners William Theodor Lehn-Schiøler works with.",
+        "cv/people.yaml",
+        "The students, researchers, professors and industry partners I work with.",
+    )
+    for g in people.get("groups") or []:
+        if not g.get("people"):
+            continue
+        html += (
+            f'        <section class="section" id="{slug(g["title"].replace("&amp;", ""))}">\n'
+            f'            <h2 class="section-title">{g["title"]}</h2>\n'
+            '            <div class="section-body">\n'
+            '                <ul class="people">\n'
+            + "\n".join(person_card(p, joint, "                    ") for p in g["people"])
+            + "\n                </ul>\n"
+            "            </div>\n"
+            "        </section>\n\n"
+        )
+    return html + END
+
+
 def nice_scale(peak):
     """Axis top and step giving at most four clean gridlines above zero."""
     step = next(s for s in (m * 10 ** e for e in range(6) for m in (1, 2, 5)) if math.ceil(peak / s) <= 4)
@@ -652,6 +715,8 @@ def main():
 
     (ROOT / "presentations.html").write_text(presentations_page(media), encoding="utf-8")
     (ROOT / "news.html").write_text(news_page(news), encoding="utf-8")
+    people = yaml.safe_load((ROOT / "cv" / "people.yaml").read_text(encoding="utf-8")) or {}
+    (ROOT / "people.html").write_text(people_page(people, data), encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -328,6 +328,8 @@ main { padding-bottom: 40px; }
     font-weight: 500;
 }
 
+.more + .more { margin-left: 20px; }
+
 /* ── News ──────────────────────────────────────────────────────────── */
 .news { list-style: none; margin: 0; padding: 0; }
 
@@ -621,6 +623,57 @@ main { padding-bottom: 40px; }
 .card h3 { font-size: 1.02rem; margin-bottom: 6px; }
 .card p  { font-size: 0.93rem; color: var(--text-2); margin-bottom: 0; }
 .card .chips { margin-top: 14px; }
+
+/* ── People (Collaborators) ──────────────────────────────────────── */
+.people {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 28px 20px;
+}
+
+.person { position: relative; text-align: center; border-radius: var(--radius); }
+.person:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; }
+.person .avatar {
+    display: grid;
+    place-items: center;
+    width: 96px;
+    height: 96px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: var(--surface-2);
+    border: 1px solid var(--rule);
+    color: var(--text-3);
+    font-family: var(--serif);
+    font-size: 1.6rem;
+}
+.person h3 { font-size: 0.98rem; margin: 0 0 2px; }
+.person p  { font-size: 0.84rem; color: var(--text-2); margin: 0; }
+.person .person-papers { color: var(--text-3); margin-top: 4px; }
+.person .person-links { margin-top: 4px; }
+
+/* `relation`: a card over the person on hover, or on focus (keyboard, tap) */
+.person .person-relation {
+    position: absolute;
+    top: 0;
+    left: -8px;
+    right: -8px;
+    z-index: 2;
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    color: var(--text);
+    text-align: left;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.15s, visibility 0.15s;
+}
+.person:hover .person-relation,
+.person:focus-within .person-relation { opacity: 1; visibility: visible; }
 
 /* ── Footer ────────────────────────────────────────────────────────── */
 .site-footer {

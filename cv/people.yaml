@@ -1,0 +1,127 @@
+# Single source for people.html (the People tab), rendered by
+# scripts/build_publications.py. Groups appear in this order; an empty group is
+# skipped. Within a group, people are shown in the order listed.
+#
+#   name      full name (required)
+#   role      one line under the name, e.g. "Professor, DTU Compute" or "MSc student, DTU"
+#   relation  how we work together; shown over the person on hover (or tap/focus),
+#             e.g. "Co-supervised their MSc thesis on EEG artefact detection (2025)"
+#   url       personal or institutional page; the name links here
+#   linkedin  LinkedIn profile URL } the name links to the first of url, linkedin,
+#   scholar   Google Scholar URL   } scholar; the other two show as small links
+#   photo     square image under media/people/ (~320x320 px JPG); without one the
+#             circle shows their initials. Ask people before adding their photo
+#   author    the name exactly as in cv/publications.yaml author lists (e.g.
+#             "S Beniczky"); adds an automatic "N papers together" line
+#
+# `unsorted` is never rendered: every past coauthor not yet placed in a group,
+# most joint papers first. Move people into a group (fixing `name` to their full
+# name), or delete the ones you don't want listed.
+
+groups:
+  - title: "Students"
+    people: []
+
+  - title: "PhDs &amp; postdocs"
+    people: []
+
+  - title: "Professors"
+    people:
+      - name: "Lars Kai Hansen"
+        role: "Professor, DTU Compute"
+        author: "LK Hansen"
+      - name: "Sándor Beniczky"
+        role: "Professor, Aarhus University &amp; Danish Epilepsy Centre"
+        author: "S Beniczky"
+      - name: "Emmanuel Mignot"
+        role: "Professor, Stanford University"
+        author: "E Mignot"
+
+  - title: "Industry"
+    people: []
+
+unsorted:
+  - name: "A Brink-Kjær"
+    author: "A Brink-Kjær"   # 3 papers, 2026: Pretraining on Sleep Data Improves non-Sleep Biosignal Tasks (+2 more)
+  - name: "MG Pedersen"
+    author: "MG Pedersen"   # 3 papers, 2026: Clinical Feasibility of Smartphone-based EEG in Kenya (+2 more)
+  - name: "R Thapa"
+    author: "R Thapa"   # 3 papers, 2026: Pretraining on Sleep Data Improves non-Sleep Biosignal Tasks (+2 more)
+  - name: "S Armand Larsen"
+    author: "S Armand Larsen"   # 3 papers, 2026: Clinical Feasibility of Smartphone-based EEG in Kenya (+2 more)
+  - name: "AM Storgaard"
+    author: "AM Storgaard"   # 2 papers, 2026: Clinical Feasibility of Smartphone-based EEG in Kenya (+1 more)
+  - name: "J Zou"
+    author: "J Zou"   # 2 papers, 2026: Learning transferable human physiology from two million hours of sl… (+1 more)
+  - name: "MR Kjær"
+    author: "MR Kjær"   # 2 papers, 2026: Pretraining on Sleep Data Improves non-Sleep Biosignal Tasks (+1 more)
+  - name: "MS Nilsson"
+    author: "MS Nilsson"   # 2 papers, 2026: Real-Time EEG Cap Electrode Detection for Guided Point-of-Care Plac… (+1 more)
+  - name: "N Enkhtsetseg"
+    author: "N Enkhtsetseg"   # 2 papers, 2026: Clinical Feasibility of Smartphone-based EEG in Kenya (+1 more)
+  - name: "NJ Fidele"
+    author: "NJ Fidele"   # 2 papers, 2026: Clinical Feasibility of Smartphone-based EEG in Kenya (+1 more)
+  - name: "NS Detlefsen"
+    author: "NS Detlefsen"   # 2 papers, 2026: Real-Time EEG Cap Electrode Detection for Guided Point-of-Care Plac… (+1 more)
+  - name: "R Gatej"
+    author: "R Gatej"   # 2 papers, 2026: Mechanistic Interpretability of EEG Foundation Models via Sparse Au… (+1 more)
+  - name: "T Lehn-Schiøler"
+    author: "T Lehn-Schiøler"   # 2 papers, 2026: Mechanistic Interpretability of EEG Foundation Models via Sparse Au… (+1 more)
+  - name: "A Gjølbye"
+    author: "A Gjølbye"   # 1 paper, 2024: SPEED: Scalable Preprocessing of EEG Data for Self-Supervised Learn…
+  - name: "A Specht"
+    author: "A Specht"   # 1 paper, 2026: Learning transferable human physiology from two million hours of sl…
+  - name: "AA Arbune"
+    author: "AA Arbune"   # 1 paper, 2026: Clinical Feasibility of Smartphone-based EEG in Kenya
+  - name: "AB Justesen"
+    author: "AB Justesen"   # 1 paper, 2026: Artificial intelligence-enabled quality assurance for point-of-care…
+  - name: "AG Madsen"
+    author: "AG Madsen"   # 1 paper, 2023: Concept-based explainability for an EEG transformer model
+  - name: "B Arnardóttir"
+    author: "B Arnardóttir"   # 1 paper, 2023: Concept-based explainability for an EEG transformer model
+  - name: "B He"
+    author: "B He"   # 1 paper, 2026: Pretraining on Sleep Data Improves non-Sleep Biosignal Tasks
+  - name: "C Sun"
+    author: "C Sun"   # 1 paper, 2026: Learning transferable human physiology from two million hours of sl…
+  - name: "D Rice"
+    author: "D Rice"   # 1 paper, 2026: Clinical Feasibility of Smartphone-based EEG in Kenya
+  - name: "ERM Heremans"
+    author: "ERM Heremans"   # 1 paper, 2026: Learning transferable human physiology from two million hours of sl…
+  - name: "G Wambugu"
+    author: "G Wambugu"   # 1 paper, 2026: Clinical Feasibility of Smartphone-based EEG in Kenya
+  - name: "H Ahmed"
+    author: "H Ahmed"   # 1 paper, 2026: Learning transferable human physiology from two million hours of sl…
+  - name: "H Moore IV"
+    author: "H Moore IV"   # 1 paper, 2026: Learning transferable human physiology from two million hours of sl…
+  - name: "HG Zhang"
+    author: "HG Zhang"   # 1 paper, 2026: Learning transferable human physiology from two million hours of sl…
+  - name: "L Klok"
+    author: "L Klok"   # 1 paper, 2024: Low-cost portable EEG device for bridging the diagnostic gap in res…
+  - name: "L Skerath"
+    author: "L Skerath"   # 1 paper, 2024: SPEED: Scalable Preprocessing of EEG Data for Self-Supervised Learn…
+  - name: "M Cacic Hribljan"
+    author: "M Cacic Hribljan"   # 1 paper, 2026: Clinical Feasibility of Smartphone-based EEG in Kenya
+  - name: "M Dige"
+    author: "M Dige"   # 1 paper, 2026: Learning transferable human physiology from two million hours of sl…
+  - name: "N Langer"
+    author: "N Langer"   # 1 paper, 2024: SPEED: Scalable Preprocessing of EEG Data for Self-Supervised Learn…
+  - name: "N Spicher"
+    author: "N Spicher"   # 1 paper, 2026: Pretraining on Sleep Data Improves non-Sleep Biosignal Tasks
+  - name: "N Williams"
+    author: "N Williams"   # 1 paper, 2026: Mechanistic Interpretability of EEG Foundation Models via Sparse Au…
+  - name: "NR Lorenzen"
+    author: "NR Lorenzen"   # 1 paper, 2026: Learning transferable human physiology from two million hours of sl…
+  - name: "P Hempel"
+    author: "P Hempel"   # 1 paper, 2026: Pretraining on Sleep Data Improves non-Sleep Biosignal Tasks
+  - name: "R Guillard"
+    author: "R Guillard"   # 1 paper, 2026: Learning transferable human physiology from two million hours of sl…
+  - name: "S Puthusserypady"
+    author: "S Puthusserypady"   # 1 paper, 2026: Mechanistic Interpretability of EEG Foundation Models via Sparse Au…
+  - name: "SC Kivelson"
+    author: "SC Kivelson"   # 1 paper, 2026: Learning transferable human physiology from two million hours of sl…
+  - name: "U Gimenez"
+    author: "U Gimenez"   # 1 paper, 2026: Learning transferable human physiology from two million hours of sl…
+  - name: "U Hanif"
+    author: "U Hanif"   # 1 paper, 2026: Learning transferable human physiology from two million hours of sl…
+  - name: "Á Jónsdóttir"
+    author: "Á Jónsdóttir"   # 1 paper, 2023: Concept-based explainability for an EEG transformer model
