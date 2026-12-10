@@ -32,11 +32,11 @@ groups:
         relation: "One of my main supervisors"
         author: "LK Hansen"
       - name: "Sándor Beniczky"
-        role: "Professor, Aarhus University &amp; Danish Epilepsy Centre"
+        role: "Professor, University of Copenhagen"
         relation: "One of my main supervisors"
         author: "S Beniczky"
       - name: "Sadasivan Puthusserypady"
-        role: "Associate Professor, DTU Health Tech"
+        role: "Professor, DTU Health Tech"
         relation: "One of my main supervisors"
         author: "S Puthusserypady"
 
